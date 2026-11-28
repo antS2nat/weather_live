@@ -1,8 +1,8 @@
 {
-    "versionCode":  15,
-    "versionName":  "1.2.3",
-    "apkUrl":  "https://raw.githubusercontent.com/tuanna27693/weather_live/main/apk/LiveWeather-1.2.3.apk",
-    "sha256":  "daf563e1fd8bc5f8a127eec59bbc085490ca889dd188626b64a93e8d3ed0fad5",
+    "versionCode":  16,
+    "versionName":  "1.2.4",
+    "apkUrl":  "https://raw.githubusercontent.com/tuanna27693/weather_live/main/apk/LiveWeather-1.2.4.apk",
+    "sha256":  "c89d3048da4d8ef98d5ef36244d0f4038917654ea7c3aeeaee3134ddfa1ca7bc",
     "size":  2802824,
-    "notes":  "Bỏ mây ti (các vệt mảnh trên cao). Khi trời chủ yếu có mây tầng cao, mây được vẽ mỏng hơn."
+    "notes":  "Sửa lỗi mặt trăng thành đĩa đen khi đi gần đúng đỉnh đầu."
 }
