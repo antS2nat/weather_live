@@ -1,8 +1,8 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.2.4",
-    "apkUrl":  "https://raw.githubusercontent.com/tuanna27693/weather_live/main/apk/LiveWeather-1.2.4.apk",
-    "sha256":  "c89d3048da4d8ef98d5ef36244d0f4038917654ea7c3aeeaee3134ddfa1ca7bc",
-    "size":  2802824,
-    "notes":  "Sửa lỗi mặt trăng thành đĩa đen khi đi gần đúng đỉnh đầu."
+    "versionCode":  17,
+    "versionName":  "1.2.5",
+    "apkUrl":  "https://raw.githubusercontent.com/tuanna27693/weather_live/main/apk/LiveWeather-1.2.5.apk",
+    "sha256":  "9be848293f3f663583508e166b1f6cf9a1d04b8c6add93e2e0482dfdb144cadb",
+    "size":  2786653,
+    "notes":  "Widget \"Thời tiết\": thay câu tục ngữ hàng ngày bằng khả năng mưa, chất lượng không khí (AQI) và tốc độ gió."
 }
