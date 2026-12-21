@@ -1,8 +1,8 @@
 {
-    "versionCode":  17,
-    "versionName":  "1.2.5",
-    "apkUrl":  "https://raw.githubusercontent.com/tuanna27693/weather_live/main/apk/LiveWeather-1.2.5.apk",
-    "sha256":  "9be848293f3f663583508e166b1f6cf9a1d04b8c6add93e2e0482dfdb144cadb",
+    "versionCode":  18,
+    "versionName":  "1.2.6",
+    "apkUrl":  "https://raw.githubusercontent.com/tuanna27693/weather_live/main/apk/LiveWeather-1.2.6.apk",
+    "sha256":  "4e08c80eaf70b6696173f889e24acbc85490596d3415878c128f6ade2bef0c39",
     "size":  2786653,
-    "notes":  "Widget \"Thời tiết\": thay câu tục ngữ hàng ngày bằng khả năng mưa, chất lượng không khí (AQI) và tốc độ gió."
+    "notes":  "Sửa lỗi đĩa xám tối đè lên mặt trời lúc bình minh và hoàng hôn khi gần ngày trăng non."
 }
